@@ -1,0 +1,1 @@
+Upload this archive as a Node.js application. Runtime: Node.js 24. Entry file: server.cjs. Override startup command: node server.cjs. No npm install is needed for website hosting. Activate Domains after startup. Mobile build commands remain in MOBILE_SETUP.md. Streams play directly in the browser; availability is not guaranteed.
